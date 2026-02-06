@@ -1,0 +1,11 @@
+.Navbar{
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    width: 50%;
+    margin:auto;
+    display: flex;
+    gap: 20%;
+   
+
+}
